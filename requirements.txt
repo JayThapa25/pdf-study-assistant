@@ -1,0 +1,13 @@
+requirements = """
+streamlit
+numpy
+faiss-cpu
+pypdf
+sentence-transformers
+google-genai
+"""
+
+with open("requirements.txt", "w") as file:
+    file.write(requirements.strip())
+
+print("requirements.txt created successfully!")
